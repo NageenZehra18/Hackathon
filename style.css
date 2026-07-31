@@ -1,34 +1,213 @@
+header{
+    background:white;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 50px;
+    box-shadow:0 2px 5px rgba(0,0,0,0.1);
+}
+.logo{
+    font-size:30px;
+    font-weight:bold;
+    color:#00b14f;
+}
+nav a{
+    text-decoration:none;
+    color:black;
+    margin:0 15px;
+    font-size:16px;
+}
+nav a:hover{
+    color:#00b14f;
+}
 .cards{
-    display: flex;
-    gap: 25px;
-    margin: 25px;
+    width:90%;
+    margin:10px auto;
+    display:flex;
+    justify-content:space-between;
+    flex-wrap:wrap;
 }
 .card{
-    width: 200px;
-    height: 300px;
-    border: 2px solid black;
-    padding: 30px;
-    background-color: gray;
+    width:23%;
+    min-height:430px;
+    border-radius:15px;
+    padding:5px;
+    color:white;
+    position:relative;
+    transition:0.3s;
+}
+.card:hover{
+    transform:translateY(-10px);
 }
 .blue{
-    background: blue;
-    color: white;
+    background:#2563eb;
 }
 .green{
-    background: greenyellow;
-    color: white;
+    background:#c8f7c5;
+    color:black;
 }
 .purple{
-    background-color: blueviolet;
-    color: white;
+    background:#5b6cff;
 }
 .dark{
-    background-color: darkblue;
-    color: white;
+    background:#18213d;
 }
-.slideshow{
-    width: 800px;
-    height: 500px;
-    margin: auto;
-    overflow: hidden;
+.card h1{
+    font-size:48px;
+}
+.card h2{
+    font-size:34px;
+    margin-bottom:25px;
+}
+.card ul{
+    list-style:none;
+}
+.card ul li{
+    margin:12px 0;
+    font-size:18px;
+}
+.card button{
+    position:absolute;
+    right:20px;
+    bottom:20px;
+    width:50px;
+    height:50px;
+    border:none;
+    border-radius:50%;
+    background:white;
+    color:black;
+    font-size:28px;
+    cursor:pointer;
+}
+.card button:hover{
+    background:#00b14f;
+    color:white;
+}
+@media(max-width:900px){
+.cards{
+    flex-direction:column;
+}
+.card{
+    width:100%;
+    margin-bottom:20px;
+}}
+.About{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+}
+.abouttext{
+    width: 50%;
+}
+.AboutImg{
+    width: 50%;
+}
+.AboutImg img{
+    width: 100%;
+}
+.Captains{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    background-color: #00b14f;
+}
+.captain{
+    width: 50%;
+}
+.CaptainImg{
+    width: 50%;
+}
+.CaptainImg img{
+    width: 100%;
+}
+.Engineering{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+}
+.eng{
+    width: 50%;
+}
+.EngImg{
+    width: 50%;
+}
+.EngImg img{
+    width: 100%;
+}
+.socials{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+}
+.social{
+    width: 50%;
+}
+.SocialImg{
+    width: 50%;
+}
+.SocialImg img{
+    width: 100%;
+}
+.blog{
+    background-color: #00b14f;
+    padding: 40px 7%;
+    display: flex;
+    gap: 70px;
+}
+.cardb{
+    flex: 1;
+}
+.cardb img{
+    width: 100%;
+    height: 350px;
+    border-radius: 40px;
+    object-fit: cover;
+}
+.cardb p{
+    color: black;
+    font-size: 10px;
+    line-height: 2;
+}
+.cardb h2{
+    color: black;
+    font-size: 10px;
+    margin: 20px 0;
+}
+.cardb button{
+    background: white;
+    border: none;
+    padding: 14px 25px;
+    border-radius: 12px;
+    font-size: 10px;
+}
+footer{
+    padding: 50px 30px 20px;
+}
+.footer{
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    cursor: pointer;
+}
+.footer div{
+    flex: 1;
+}
+.footer p{
+    margin: 15px 0;
+}
+.bottom{
+    display: flex;
+    justify-content: space-between;
+}
+@media(max-width: 600px){
+    .footer{
+        flex-direction: column;
+    }
+    .bottom{
+        flex-direction: column;
+    }
 }
